@@ -1,5 +1,4 @@
 {
-  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
   "name": "plugin-simplos",
   "displayName": "Plugin Simplös",
   "version": "2.0.0",
@@ -7,7 +6,7 @@
   "author": {
     "name": "Simplös"
   },
-  "license": "Skills gratuitas: uso profissional permitido, proibida a revenda. Pacote completo: licença individual (ver LICENSE.md).",
+  "license": "SEE LICENSE IN LICENSE.md",
   "keywords": [
     "contabilidade",
     "contador",
@@ -27,5 +26,7 @@
     "fiscal",
     "brasil"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "repository": "https://github.com/simplos-ia/simplos-plugin",
+  "homepage": "https://github.com/simplos-ia/simplos-plugin"
 }

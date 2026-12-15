@@ -1,0 +1,26 @@
+{
+  "name": "simplos",
+  "owner": {
+    "name": "Simplös"
+  },
+  "metadata": {
+    "description": "Plugin Simplös: skills de IA para contabilidade em português"
+  },
+  "plugins": [
+    {
+      "name": "plugin-simplos",
+      "source": "plugin-simplos",
+      "description": "10 skills grátis de contabilidade e ativação do pacote completo de 138 skills",
+      "version": "2.0.0",
+      "logo": "plugin-simplos/assets/logo.png",
+      "category": "productivity",
+      "keywords": [
+        "contabilidade",
+        "contador",
+        "fiscal",
+        "simples nacional",
+        "pt-BR"
+      ]
+    }
+  ]
+}

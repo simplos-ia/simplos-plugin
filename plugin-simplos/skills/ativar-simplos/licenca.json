@@ -3,5 +3,5 @@
   "versao_minima": "2.0.0",
   "endpoint": "A_DEFINIR",
   "checkout_url": "https://pay.kiwify.com.br/638eNqk",
-  "observacao": "Preencher endpoint (servidor de licenças) e checkout_url (produto de R$ 9,90 na Kiwify) antes de publicar."
+  "observacao": "checkout_url: produto do pacote completo (R$ 9,90) na Kiwify. endpoint: servidor de licenças ainda não configurado; enquanto isso, a ativação usa o zip baixado da área de membros (scripts/ativar.py --zip)."
 }

@@ -33,9 +33,13 @@ Licença individual por R$ 9,90. Depois da compra, peça ao seu agente: "ativar 
     /plugin marketplace add <endereço deste repositório>
     /plugin install plugin-simplos@simplos
 
-### Cursor, Codex e outros agentes
+### Grok Build, Cursor e Codex
 
-Copie as pastas de plugin-simplos/skills/ para a pasta de skills do agente, ou instale pelo marketplace do agente quando disponível.
+Instale pelo marketplace de plugins do agente (plugin-simplos) ou adicione este repositório como marketplace. O manifesto fica em .cursor-plugin/marketplace.json.
+
+### Outros agentes
+
+Copie as pastas de plugin-simplos/skills/ para a pasta de skills do agente.
 
 ## Aviso
 

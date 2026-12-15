@@ -1,6 +1,6 @@
 ---
 name: conciliacao-bancaria
-description: "Use quando precisar executar esta tarefa contábil: concilia extrato e razão: pendências, tarifas e saldos finais."
+description: "Use quando precisar fazer a conciliação bancária mensal: comparar o extrato (OFX, CSV ou PDF) com o razão da conta de banco, achar lançamentos pendentes, tarifas e diferenças, ajustar a contabilidade e fechar com o saldo final batendo."
 metadata:
   categoria: "Escrituração, Conciliação e Fechamento"
   tipo: "gratuita"
