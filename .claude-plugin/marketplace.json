@@ -1,0 +1,14 @@
+{
+  "name": "simplos",
+  "description": "Plugin Simplös: skills de IA para contabilidade",
+  "owner": {
+    "name": "Simplös"
+  },
+  "plugins": [
+    {
+      "name": "plugin-simplos",
+      "source": "./plugin-simplos",
+      "description": "10 skills grátis de contabilidade e ativação do pacote completo"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "produto": "plugin-simplos-completo",
+  "versao_minima": "2.0.0",
+  "endpoint": "A_DEFINIR",
+  "checkout_url": "https://pay.kiwify.com.br/638eNqk",
+  "observacao": "Preencher endpoint (servidor de licenças) e checkout_url (produto de R$ 9,90 na Kiwify) antes de publicar."
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "plugin-simplos",
+  "displayName": "Plugin Simplös",
+  "version": "2.0.0",
+  "description": "Plugin Simplös gratuito: 10 skills de contabilidade em português (Simples Nacional, PGDAS-D, Fator R, e-CAC, DCTFWeb, multa e juros, IRRF 2026, conciliação bancária, NFS-e Nacional, dividendos) e a skill ativar-simplos, que libera o pacote completo de 138 skills com uma chave de licença.",
+  "author": {
+    "name": "Simplös"
+  },
+  "license": "Skills gratuitas: uso profissional permitido, proibida a revenda. Pacote completo: licença individual (ver LICENSE.md).",
+  "keywords": [
+    "contabilidade",
+    "contador",
+    "fiscal",
+    "simples nacional",
+    "receita federal",
+    "folha",
+    "tributos",
+    "skills",
+    "pt-BR"
+  ],
+  "publisher": "Simplös",
+  "logo": "assets/logo.png",
+  "category": "productivity",
+  "tags": [
+    "contabilidade",
+    "fiscal",
+    "brasil"
+  ],
+  "skills": "./skills/"
+}
